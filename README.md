@@ -1,6 +1,6 @@
 # Sultan Aljobran
 
-I’m an Information Systems graduate from the University of Bahrain. I build tools that help teams check invoices, manage IT requests and analyze business data.
+I’m an Information Systems graduate from the University of Bahrain with a passion for bridging business and technology. My work focuses on enterprise automation, AI integration, ERP systems, systems analysis, and data analytics. I develop practical solutions that improve business processes, support decision-making, and address real-world organizational challenges.
 
 [Project portfolio](https://github.com/sultanaljobran-spec/sultan-aljobran-portfolio) · [LinkedIn](https://www.linkedin.com/in/sultan-al-jobran-3525ab2b2/)
 
